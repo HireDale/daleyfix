@@ -23,3 +23,4 @@ Common culprits:
 ---
 To fix the directional dialogue audio issue in games, do the following:
 
+[![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
