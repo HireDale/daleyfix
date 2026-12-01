@@ -9,6 +9,10 @@ theme: default
 Daley Fix is currently under construction!
 
 
+## **DOCUMENTATION**
+---
+Daley Fix is currently under construction!
+
 ## **ADDITIONAL LINKS**
 ---
 Learn more about my work:
@@ -27,6 +31,3 @@ Learn more about my other projects:
 [![HireDale Banner](/assets/images/hiredale-banner.png)](https://hiredale.com)
 
 [![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
-
-
-<div style="height: 60px;"></div>
