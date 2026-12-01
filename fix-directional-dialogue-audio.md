@@ -56,7 +56,13 @@ To fix the directional dialogue audio issue in games, do the following:
 </div>
 
 <ol start="5">
-  <li>In the <strong>Output</strong> panel, select <strong>Speakers</strong> if your audio device is connected to the back of the PC, or <strong>Headphones</strong> if you are using headphones or your audio device is connected to the front of the PC.</li>
+  <li>
+    In the <strong>Output</strong> panel:
+    <ul>
+      <li>Select <strong>Speakers</strong> if your audio device is connected to the back of the PC.</li>
+      <li>Select <strong>Headphones</strong> if you are using headphones or your audio device is connected to the front of the PC.</li>
+    </ul>
+  </li>
 </ol>
 
 <div align="center">
