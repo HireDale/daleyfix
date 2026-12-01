@@ -26,6 +26,7 @@ To resolve the issue, disable the **Audio Enhancements** setting in **Windows**.
 ### **NOTES**
 - Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
 - Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.
+- This guide was created for **Windows 11**. Following these instructions on older versions of Windows may not resolve the issue.
 
 ## **INSTRUCTIONS**
 ---
@@ -88,7 +89,18 @@ To fix the directional dialogue audio issue in games, do the following:
 <ol start="7">
   <li>Launch the game to see if the audio problem has been resolved.</li>
 </ol>
-
 ## **PROBLEMS ENCOUNTERED**
+
+### Unable to access Windows sound settings
+- **REASON:** Access to Windows settings is restricted by the system administrator or organizational policies.
+- **SOLUTION:** Contact your system administrator to request permission to access and modify the sound settings.
+
+### Unable to find the Audio Enhancements setting
+- **REASON:** The available sound options may vary depending on the audio device, driver, and Windows version.
+- **SOLUTION:** Check the properties of the currently selected output device. If the setting is unavailable, check for updated audio drivers or consult the device manufacturer's documentation.
+
+### Audio Enhancements option is unavailable or grayed out
+- **REASON:** The selected audio device or its driver may not support Windows Audio Enhancements, or the setting may be managed by the device manufacturer's software.
+- **SOLUTION:** Check the audio device manufacturer's software for additional sound processing options. You may also need to update or reinstall the audio driver.
 
 [![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
