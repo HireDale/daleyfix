@@ -21,7 +21,7 @@ To resolve the issue, disable the **Audio Enhancements** setting in **Windows**.
 ### **COMMON CULPRITS**
 - Elder Scrolls V: Skyrim
 - World of Warcraft
-- Final Fantasy
+- Final Fantasy XIV
 
 ### **NOTES**
 - Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
