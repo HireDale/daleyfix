@@ -19,6 +19,11 @@ The **Directional Dialogue Audio** issue occurs when an NPC's dialogue becomes i
 - World of Warcraft
 - Final Fantasy
 
+### **NOTES**
+---
+- Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
+- Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.
+
 ## **INSTRUCTIONS**
 ---
 To fix the directional dialogue audio issue in games, do the following:
@@ -80,10 +85,5 @@ To fix the directional dialogue audio issue in games, do the following:
 <ol start="7">
   <li>Launch the game to see if the audio problem has been resolved.</li>
 </ol>
-
-## **NOTES**
----
-- Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
-- Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.
 
 [![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
