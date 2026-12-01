@@ -13,8 +13,9 @@ Daley Fix is currently under construction!
 ---
 Daley Fix is currently under construction!
 
-- [How to fix Directional Audio in Games](/fix-directional-audio.md)
-
+- [**How to fix Directional Dialogue Audio in Games**](/fix-directional-dialogue-audio.md)  
+  This guide explains how to fix directional dialogue audio in games. This issue occurs when an NPC's dialogue becomes inaudible as soon as you move the camera away from the NPC's direction. It is most noticeable during conversations and commonly occurs in open-world games with first-person or third-person perspectives.
+  
 ## **ADDITIONAL LINKS**
 ---
 Learn more about my work:
