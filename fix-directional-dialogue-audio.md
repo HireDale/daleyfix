@@ -27,17 +27,19 @@ To fix the directional dialogue audio issue in games, do the following:
 
 2. In the **Windows** search field, search for and select **Settings**.
 
-  ![Directional Audio](assets/images/directional-audio-1.png)
+![Directional Audio](assets/images/directional-audio-1.png)
 
 3. In **Settings**, navigate to **System** > **Sound**.
 
-4. In the **Advanced** panel, click **All Sound Devices**.
+![Directional Audio](assets/images/directional-audio-2.png)
 
-5. In the **Output** panel, select **Speakers** if your audio device is connected to the back of the PC, or **Headphones** if you are using headphones or your audio device is connected to the front of the PC.
+5. In the **Advanced** panel, click **All Sound Devices**.
 
-6. Set the **Audio Enhancements** option to **OFF**.
+6. In the **Output** panel, select **Speakers** if your audio device is connected to the back of the PC, or **Headphones** if you are using headphones or your audio device is connected to the front of the PC.
 
-7. Launch the game to see if the audio problem has been resolved.
+7. Set the **Audio Enhancements** option to **OFF**.
+
+8. Launch the game to see if the audio problem has been resolved.
 
 ## **NOTES**
 ---
