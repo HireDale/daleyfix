@@ -6,12 +6,13 @@ theme: default
 
 # **WEBSITE OVERVIEW**
 ---
-Daley Fix is currently under construction!
+Welcome to the **Daley Fix**, where you can find a fix for everyday problems.  
 
+Here, you can find a collection of troubleshooting guides designed to help you diagnose and resolve hardware and software issues. 
 
 ## **DOCUMENTATION**
 ---
-Daley Fix is currently under construction!
+Browse troubleshooting documentation for various topics and issues:
 
 ### **TROUBLESHOOTING**
 Find step-by-step guides to diagnose and resolve hardware and software problems.
