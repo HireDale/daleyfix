@@ -13,6 +13,8 @@ Daley Fix is currently under construction!
 ---
 Daley Fix is currently under construction!
 
+- [How to fix Directional Audio in Games](/fix-directional-audio.md)
+
 ## **ADDITIONAL LINKS**
 ---
 Learn more about my work:
