@@ -17,7 +17,7 @@ Browse troubleshooting documentation for various topics and issues:
 ### **TROUBLESHOOTING**
 Find step-by-step guides to diagnose and resolve hardware and software problems.
 
-- [**How to fix Directional Dialogue Audio in Games**](/fix-directional-dialogue-audio.md)
+- [**How to Fix Directional Dialogue Audio in Games**](/fix-directional-dialogue-audio.md)
   
 ## **ADDITIONAL LINKS**
 ---
