@@ -1,0 +1,5 @@
+title: "DALEY FIX"
+description: "YOUR FIX FOR EVERYDAY PROBLEMS"
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-include-cache
