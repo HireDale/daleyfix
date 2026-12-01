@@ -6,7 +6,7 @@ theme: default
 
 # **WEBSITE OVERVIEW**
 ---
-Browse sample documents and technical references presenting my approach to technical writing, content organization, and end-user support.
+Daley Fix is currently under construction!
 
 
 
