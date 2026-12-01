@@ -84,5 +84,6 @@ To fix the directional dialogue audio issue in games, do the following:
 ## **NOTES**
 ---
 - Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
+- Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.
 
 [![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
