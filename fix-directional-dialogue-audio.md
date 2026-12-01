@@ -37,4 +37,8 @@ To fix the directional dialogue audio issue in games, do the following:
 
 7. Launch the game to see if the audio problem has been resolved.
 
+## **NOTES**
+---
+- Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
+
 [![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
