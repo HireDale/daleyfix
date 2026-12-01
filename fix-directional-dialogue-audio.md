@@ -89,6 +89,7 @@ To fix the directional dialogue audio issue in games, do the following:
 <ol start="7">
   <li>Launch the game to see if the audio problem has been resolved.</li>
 </ol>
+
 ## **PROBLEMS ENCOUNTERED**
 
 ### Unable to access Windows sound settings
