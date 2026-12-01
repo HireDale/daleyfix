@@ -27,8 +27,9 @@ To fix the directional dialogue audio issue in games, do the following:
 
 2. In the **Windows** search field, look for **Settings**.
 
-Then from Settings, go to: System > Sound > on the Advanced panel, look for All Sound Devices > on Output panel, select Speakers when your output is plugged at the back of the PC, Headphones when you are using headphones or when your output is plugged at the front of the PC > set the Audio Enhancements option to OFF.
+3. From **Settings**, go to **System** then **Sound**.
 
-Note that you may need to restart WoW to make this work.
+4. In the **Advanced** panel, look for All Sound Devices > on Output panel, select Speakers when your output is plugged at the back of the PC, Headphones when you are using headphones or when your output is plugged at the front of the PC > set the Audio Enhancements option to OFF.
 
+Launch the game to check whether the problem has been resolved.
 [![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
