@@ -23,6 +23,7 @@ The **Directional Dialogue Audio** issue occurs when an NPC's dialogue becomes i
 ---
 To fix the directional dialogue audio issue in games, do the following:
 
+
 <ol>
   <li>Press the <strong>Windows</strong> key.</li>
   <li>In the <strong>Windows</strong> search field, search for and select <strong>Settings</strong>.</li>
@@ -41,14 +42,32 @@ To fix the directional dialogue audio issue in games, do the following:
 </div>
 
 <ol start="4">
-  <li>In the <strong>Advanced</strong> panel, click <strong>All Sound Devices</strong>.</li>
+  <li>Scroll down to the <strong>Advanced</strong> panel, then click <strong>All Sound Devices</strong>.</li>
 </ol>
 
-5. In the **Output** panel, select **Speakers** if your audio device is connected to the back of the PC, or **Headphones** if you are using headphones or your audio device is connected to the front of the PC.
+<div align="center">
+  <img src="assets/images/directional-audio-3.png" alt="Directional Audio" width="450">
+</div>
 
-6. Set the **Audio Enhancements** option to **OFF**.
+<ol start="5">
+  <li>In the <strong>Output</strong> panel, select <strong>Speakers</strong> if your audio device is connected to the back of the PC, or <strong>Headphones</strong> if you are using headphones or your audio device is connected to the front of the PC.</li>
+</ol>
 
-7. Launch the game to see if the audio problem has been resolved.
+<div align="center">
+  <img src="assets/images/directional-audio-4.png" alt="Directional Audio" width="450">
+</div>
+
+<ol start="6">
+  <li>Set the <strong>Audio Enhancements</strong> option to <strong>Off</strong>.</li>
+</ol>
+
+<div align="center">
+  <img src="assets/images/directional-audio-5.png" alt="Directional Audio" width="450">
+</div>
+
+<ol start="7">
+  <li>Launch the game to see if the audio problem has been resolved.</li>
+</ol>
 
 ## **NOTES**
 ---
