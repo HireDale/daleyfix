@@ -20,7 +20,6 @@ The **Directional Dialogue Audio** issue occurs when an NPC's dialogue becomes i
 - Final Fantasy
 
 ### **NOTES**
----
 - Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
 - Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.
 
