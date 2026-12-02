@@ -112,8 +112,10 @@ To fix the directional dialogue audio issue in games, do the following:
 ## **PROBLEMS ENCOUNTERED**
 
 ### Unable to access Windows sound settings
-- **REASON:** Access to Windows settings is restricted by the system administrator or organizational policies.
-- **SOLUTION:** Contact your system administrator to request permission to access and modify the sound settings.
+- **REASON:**  
+Access to Windows settings is restricted by the system administrator or organizational policies.
+- **SOLUTION:**  
+Contact your system administrator to request permission to access and modify the sound settings.
 
 ### Unable to find the Audio Enhancements setting
 - **REASON:** The available sound options may vary depending on the audio device, driver, and Windows version.
