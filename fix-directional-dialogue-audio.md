@@ -110,6 +110,7 @@ To fix the directional dialogue audio issue in games, do the following:
 </div>
 
 ## **PROBLEMS ENCOUNTERED**
+---
 
 ### UNABLE TO ACCESS WINDOWS SOUND SETTINGS
 
