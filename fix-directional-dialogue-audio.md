@@ -18,7 +18,7 @@ Players often attempt to troubleshoot this issue by adjusting the in-game audio 
 
 To resolve the issue, disable the **Audio Enhancements** setting in **Windows**. This can prevent Windows from applying audio processing that interferes with directional dialogue, restoring normal NPC dialogue playback.
 
-[!Directional Dialogue Comic](assets/images/directional-audio-comic.png)
+![Directional Audio Comic](assets/images/directional-audio-comic.png)
 
 ### **COMMON CULPRITS**
 - Elder Scrolls V: Skyrim
