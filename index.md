@@ -12,10 +12,10 @@ Here, you can find a collection of troubleshooting guides designed to help you d
 
 ## **DOCUMENTATION**
 ---
-Browse troubleshooting documentation for various topics and issues:
+Browse user guides for various topics and issues:
 
 ### **TROUBLESHOOTING**
-Find step-by-step guides to diagnose and resolve hardware and software problems.
+Find step-by-step instructions to diagnose and resolve hardware and software problems.
 
 - [**How to Fix Directional Dialogue Audio in Games**](/fix-directional-dialogue-audio.md)
   
