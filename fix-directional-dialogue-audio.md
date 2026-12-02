@@ -120,6 +120,8 @@ Access to Windows settings is restricted by the system administrator or organiza
 **SOLUTION**  
 Contact your system administrator to request permission to access and modify the sound settings.
 
+---
+
 ### UNABLE TO FIND THE AUDIO ENHANCEMENTS SETTING
 
 **REASON**  
@@ -127,6 +129,8 @@ The available sound options may vary depending on the audio device, driver, and 
 
 **SOLUTION**  
 Check the properties of the currently selected output device. If the setting is unavailable, check for updated audio drivers or consult the device manufacturer's documentation.
+
+---
 
 ### AUDIO ENHANCEMENTS OPTION IS UNAVAILABLE OR GRAYED OUT
 
