@@ -14,11 +14,17 @@ This guide explains how to fix directional dialogue audio in games.
 
 The **Directional Dialogue Audio** issue occurs when an NPC's dialogue becomes inaudible as soon as you move the camera away from the NPC's direction. It is most noticeable during conversations and commonly occurs in open-world games with first-person or third-person perspectives.
 
+<div align="center">
+  <img src="assets/images/directional-audio-comic.png" alt="Directional Audio Comic" width="450" style="margin-bottom: 10px;">
+</div>
+
 This issue can affect both **gameplay** and **immersion**. 
 
 In games that rely on directional audio cues, players may miss important sounds coming from sources outside their character's immediate field of view, potentially affecting their ability to perform certain tasks. It can also disrupt the experience of simply listening to an NPC's dialogue while freely moving the camera around.
 
-![Directional Audio Comic](assets/images/directional-audio-comic.png)
+<div align="center">
+  <img src="assets/images/directional-audio-comic-3.png" alt="Directional Audio Dodge" width="450" style="margin-bottom: 10px;">
+</div>
 
 Players often attempt to troubleshoot this issue by adjusting the in-game audio settings, only to find that these changes have no effect. The cause may lie outside the game itself, specifically in Windows audio processing.
 
@@ -99,7 +105,9 @@ To fix the directional dialogue audio issue in games, do the following:
   <li>Launch the game to see if the audio problem has been resolved.</li>
 </ol>
 
-![Directional Audio Comic Fix](assets/images/directional-audio-comic-2.png)
+<div align="center">
+  <img src="assets/images/directional-audio-comic-2.png" alt="Directional Audio Fix" width="450" style="margin-bottom: 10px;">
+</div>
 
 ## **PROBLEMS ENCOUNTERED**
 
