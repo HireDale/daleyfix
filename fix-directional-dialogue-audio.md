@@ -28,20 +28,22 @@ In games that rely on directional audio cues, players may miss important sounds 
 
 Players often attempt to troubleshoot this issue by adjusting the in-game audio settings, only to find that these changes have no effect. The cause may lie outside the game itself, specifically in Windows audio processing.
 
-### **QUICK FIX**
-To resolve the issue, disable the **Audio Enhancements** setting in **Windows**. This can prevent Windows from applying audio processing that interferes with directional dialogue, restoring normal NPC dialogue playback.
-
-For detailed, step-by-step instructions, continue reading below.
-
 ### **COMMON CULPRITS**
 - **Elder Scrolls** games
 - **Final Fantasy** games
 - MMORPGs like **World of Warcraft**
 
 ### **NOTES**
-- Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
-- Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.
+- Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.  
+
+- Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.  
+
 - This guide was created for **Windows 11**. Following these instructions on older versions of Windows may not resolve the issue.
+
+## **QUICK FIX**
+To resolve the issue, disable the **Audio Enhancements** setting in **Windows**. This can prevent Windows from applying audio processing that interferes with directional dialogue, restoring normal NPC dialogue playback.
+
+For detailed, step-by-step instructions, continue reading below.
 
 ## **INSTRUCTIONS**
 ---
