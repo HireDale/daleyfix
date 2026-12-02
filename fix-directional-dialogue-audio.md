@@ -41,6 +41,8 @@ Players often attempt to troubleshoot this issue by adjusting the in-game audio 
 - This guide was created for **Windows 11**. Following these instructions on older versions of Windows may not resolve the issue.
 
 ## **QUICK FIX**
+---
+
 To resolve the issue, disable the **Audio Enhancements** setting in **Windows**. This can prevent Windows from applying audio processing that interferes with directional dialogue, restoring normal NPC dialogue playback.
 
 For detailed, step-by-step instructions, continue reading below.
