@@ -33,7 +33,9 @@ Players often attempt to troubleshoot this issue by adjusting the in-game audio 
 - **Final Fantasy** games
 - MMORPGs like **World of Warcraft**
 
-### **NOTES**
+## **NOTES**
+---
+
 - Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.  
 
 - Certain games have built-in directional dialogue audio settings. You may need to adjust both the game's dialogue audio settings and your PC's audio settings to get the desired results.  
