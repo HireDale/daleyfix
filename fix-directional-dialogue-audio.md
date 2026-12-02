@@ -28,7 +28,7 @@ For detailed, step-by-step instructions, continue reading below.
 ### **COMMON CULPRITS**
 - **Elder Scrolls** games
 - **Final Fantasy** games
-- MMORPGs like** World of Warcraft**
+- MMORPGs like **World of Warcraft**
 
 ### **NOTES**
 - Close the game before proceeding with the troubleshooting steps to prevent conflicts with the settings changes.
