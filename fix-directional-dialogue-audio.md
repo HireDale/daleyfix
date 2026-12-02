@@ -14,11 +14,11 @@ This guide explains how to fix directional dialogue audio in games.
 
 The **Directional Dialogue Audio** issue occurs when an NPC's dialogue becomes inaudible as soon as you move the camera away from the NPC's direction. It is most noticeable during conversations and commonly occurs in open-world games with first-person or third-person perspectives.
 
+![Directional Audio Comic](assets/images/directional-audio-comic.png)
+
 Players often attempt to troubleshoot this issue by adjusting the in-game audio settings, only to find that these changes have no effect. The cause may lie outside the game itself, specifically in Windows audio processing.
 
 To resolve the issue, disable the **Audio Enhancements** setting in **Windows**. This can prevent Windows from applying audio processing that interferes with directional dialogue, restoring normal NPC dialogue playback.
-
-![Directional Audio Comic](assets/images/directional-audio-comic.png)
 
 ### **COMMON CULPRITS**
 - Elder Scrolls V: Skyrim
